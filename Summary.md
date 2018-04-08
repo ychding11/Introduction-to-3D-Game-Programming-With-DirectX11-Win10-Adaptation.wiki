@@ -1,0 +1,6 @@
+## Texture
+1. You can't Map a `D3D11_USAGE_DEFAULT` texture. Instead You need to create a `D3D11_USAGE_STAGING` texture and then Map and CopyResource it to `D3D11_USAGE_DEFAULT` texture. A `D3D11_USAGE_STAGING` texture must be created with bind flag 0.
+   > **D3D11_USAGE_DEFAULT** restricts access almost entirely to the GPU. **D3D11_USAGE_STAGING** restricts access almost entirely to the CPU and allows only a data transfer (copy) of a resource between the GPU and the CPU. 
+1. [Texassemble](https://github.com/Microsoft/DirectXTex/wiki/Texassemble) `array` can only assemble simple textures without mipmaps.
+1. [Texdiag](https://github.com/Microsoft/DirectXTex/wiki/Texdiag) can dispaly infomation of a texture.
+1. `CreateDDSTextureFromFileEx() ` has little examples to learn.

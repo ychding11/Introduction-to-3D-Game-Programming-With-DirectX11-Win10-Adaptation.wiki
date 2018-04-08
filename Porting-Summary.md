@@ -4,3 +4,6 @@
 1. [Texassemble](https://github.com/Microsoft/DirectXTex/wiki/Texassemble) `array` can only assemble simple textures without mipmaps.
 1. [Texdiag](https://github.com/Microsoft/DirectXTex/wiki/Texdiag) can dispaly infomation of a texture.
 1. `CreateDDSTextureFromFileEx() ` has little examples to learn.
+
+## Building
+1. VS2015 has a bug. only `#pragma comment(lib,"d3d11.lib")` takes effects.

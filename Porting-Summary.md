@@ -13,3 +13,4 @@
 - [D3D11_USAGE](https://msdn.microsoft.com/en-us/library/windows/desktop/ff476259(v=vs.85).aspx)
 - [D3D11_BIND_FLAG](https://msdn.microsoft.com/en-us/library/windows/desktop/ff476085(v=vs.85).aspx)
 - [D3D11_CPU_ACCESS_FLAG](https://msdn.microsoft.com/en-us/library/windows/desktop/ff476106(v=vs.85).aspx)
+- [DDSTextureLoader](https://github.com/Microsoft/DirectXTK/wiki/DDSTextureLoader)

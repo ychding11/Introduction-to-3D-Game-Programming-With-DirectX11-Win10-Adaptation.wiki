@@ -7,6 +7,11 @@
 1. How to create a Texture 2D array from an array of texture with mipmaps?
 1. Why we need a DDS file format?
 
+## Mesh Format
+1. [Meshconvert](https://github.com/Microsoft/DirectXMesh/wiki/Meshconvert) 
+   > Wavefront OBJ --->.SDKMESH file (the default),CMO file (requires normals, tangents and texture coordinates), .VBO file (requires normals and texture coordinates)
+1. [geometry container formats](https://github.com/Microsoft/DirectXMesh/wiki/Geometry-formats)
+
 ## Building
 1. VS2015 has a bug. only `#pragma comment(lib,"d3d11.lib")` takes effects.
 
